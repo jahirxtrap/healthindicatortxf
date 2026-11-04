@@ -1,1 +1,1 @@
-- Update to 1.21.10
+- Fixed the health bar not showing with hitboxes enabled
