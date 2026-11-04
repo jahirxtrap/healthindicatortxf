@@ -22,7 +22,7 @@ public class Hud extends Screen {
     }
 
     public void draw(GuiGraphicsExtractor guiGraphics) {
-        if (this.minecraft != null && (this.minecraft.getDebugOverlay().showDebugScreen() || this.minecraft.gui.hud.isHidden()))
+        if (this.minecraft != null && (this.minecraft.debugEntries.isOverlayVisible() || this.minecraft.gui.hud.isHidden()))
             return;
         float scale = (float) ModConfig.scale;
         float x = determineX();
