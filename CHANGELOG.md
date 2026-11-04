@@ -1,1 +1,1 @@
-- Updated config lib
+- Fixed the health bar not showing with hitboxes enabled
