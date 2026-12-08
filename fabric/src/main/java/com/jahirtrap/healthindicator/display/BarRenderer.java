@@ -4,7 +4,7 @@ import com.jahirtrap.healthindicator.data.BarState;
 import com.jahirtrap.healthindicator.data.BarStates;
 import com.jahirtrap.healthindicator.init.ModConfig;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.LivingEntity;
 
@@ -66,7 +66,7 @@ public class BarRenderer {
         int size = (int) (percent * width);
 
         int argb = (255 << 24) | (color & 0xffffff);
-        guiGraphics.blit(RenderPipelines.GUI_TEXTURED, GUI_BARS_TEXTURES, 0, y, 0, v, size, height, 128, 128, argb);
+        guiGraphics.blit(GuiPipeline.TEXTURED, GUI_BARS_TEXTURES, 0, y, 0, v, size, height, 128, 128, argb);
     }
 
     private static void drawBackground(GuiGraphicsExtractor guiGraphics, int color, int alpha, int wVal1, int maxWidth, int minOffset) {

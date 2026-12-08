@@ -1,1 +1,1 @@
-- Fixed the health bar not showing with hitboxes enabled
+- Update to 26.4

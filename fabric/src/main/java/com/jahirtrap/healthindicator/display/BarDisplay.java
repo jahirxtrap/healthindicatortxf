@@ -3,7 +3,7 @@ package com.jahirtrap.healthindicator.display;
 import com.jahirtrap.healthindicator.init.ModConfig;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.LivingEntity;
@@ -99,15 +99,15 @@ public class BarDisplay {
     }
 
     private void renderArmorIcon(GuiGraphicsExtractor guiGraphics, int x) {
-        guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, ARMOR_FULL_SPRITE, x, 1, 9, 9);
+        guiGraphics.blitSprite(GuiPipeline.TEXTURED, ARMOR_FULL_SPRITE, x, 1, 9, 9);
     }
 
     private void renderHeartIcon(GuiGraphicsExtractor guiGraphics, int x, LivingEntity entity) {
         Identifier icon = HEART_FULL_SPRITE;
-        guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, HEART_CONTAINER_SPRITE, x, 1, 9, 9);
+        guiGraphics.blitSprite(GuiPipeline.TEXTURED, HEART_CONTAINER_SPRITE, x, 1, 9, 9);
 
         if (ModConfig.dynamicHeartTexture) icon = getHeartSprite(entity);
-        guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, icon, x, 1, 9, 9);
+        guiGraphics.blitSprite(GuiPipeline.TEXTURED, icon, x, 1, 9, 9);
     }
 
     private Identifier getHeartSprite(LivingEntity entity) {
